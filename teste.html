@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deck de Ressonadores - Duel Links</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #1f1c2c, #928dab);
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            width: 100%;
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        header p {
+            font-size: 1.2em;
+            text-shadow: 1px 1px 3px #000;
+        }
+
+        nav {
+            background-color: rgba(0,0,0,0.7);
+            padding: 15px;
+            text-align: center;
+            width: 100%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+            transform: scale(1.1);
+        }
+
+        main {
+            width: 100%;
+            max-width: 1000px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        section {
+            width: 90%;
+            padding: 40px 20px;
+            margin: 20px 0;
+            background-color: rgba(0,0,0,0.5);
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            color: #ffcc00;
+            text-shadow: 1px 1px 2px #000;
+        }
+
+        section p, section ul, section ol {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        ul li, ol li {
+            margin-bottom: 10px;
+        }
+
+        .card {
+            width: 100%;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+        }
+
+        .card img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .gallery img {
+            width: 250px;
+            border-radius: 10px;
+            transition: transform 0.3s, filter 0.3s;
+            cursor: pointer;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+            filter: brightness(1.2);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(0,0,0,0.8);
+            width: 100%;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Deck de Ressonadores</h1>
+        <p>Domine o poder dos Ressonadores em seus duelos de Duel Links!</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#cartas">Cartas</a>
+        <a href="#estrategia">Estratégia</a>
+        <a href="#galeria">Galeria</a>
+    </nav>
+
+    <main>
+        <section id="sobre" class="card">
+            <h2>Sobre o Deck de Ressonadores</h2>
+            <p>O deck de Ressonadores permite invocações rápidas, combinações de sincronização e ataques devastadores. É perfeito para quem gosta de dominar o campo com estratégia e velocidade.</p>
+            <img src="https://static.wikia.nocookie.net/yugioh/images/7/71/RedDragonArchfiend-EOTK-EN-C-1E.png" alt="Ressonador Vermelho">
+        </section>
+
+        <section id="cartas" class="card">
+            <h2>Cartas Principais</h2>
+            <ul>
+                <li>Ressonador Vermelho</li>
+                <li>Dragão Arquidemônio Vermelho</li>
+                <li>Ressonador Azul</li>
+                <li>Sincronizador de Magia</li>
+            </ul>
+        </section>
+
+        <section id="estrategia" class="card">
+            <h2>Estratégia do Deck</h2>
+            <ol>
+                <li>Invocar monstros de baixo nível rapidamente.</li>
+                <li>Sincronizar com monstros de alto nível para combos devastadores.</li>
+                <li>Controlar o campo com efeitos de suporte e manter o ritmo do duelo.</li>
+            </ol>
+        </section>
+
+        <section id="galeria" class="card">
+            <h2>Galeria de Imagens</h2>
+            <div class="gallery">
+                <img src="https://static.wikia.nocookie.net/yugioh/images/5/5d/RedDragonArchfiend.png" alt="Dragão Vermelho">
+                <img src="https://static.wikia.nocookie.net/yugioh/images/d/d0/BlueResonator.png" alt="Ressonador Azul">
+                <img src="https://static.wikia.nocookie.net/yugioh/images/8/8c/RedResonator.png" alt="Ressonador Vermelho">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Duel Links Fansite - Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
